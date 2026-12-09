@@ -46,10 +46,10 @@ python3 scripts/registry.py validate
 
 ## Run your own registry
 
-Any folder or static host with an `index.json` works as a private team registry:
+Any folder or static host with an `index.json` works as a private team registry, so your team's agents learn your internal CLIs too:
 
 ```bash
-python3 scripts/registry.py build          # writes index.json next to skills/
+skillterm index ~/work/team-skills          # writes index.json next to skills/
 ```
 
 ```toml
