@@ -1,0 +1,481 @@
+{
+  "format": 1,
+  "name": "skillterm community registry",
+  "skills": [
+    {
+      "name": "aws",
+      "description": "AWS CLI v2 (`aws`) for managing Amazon Web Services from the shell: S3 uploads/downloads/sync, EC2 instances, IAM roles and policies, STS identity and role assumption, Lambda invoke/deploy, CloudWatch Logs tail, CloudFormation stack deploy/delete, ECR docker login, EKS kubeconfig, SSM sessions, DynamoDB, tagging, profiles, SSO login and credentials. Use when the user wants to run or script `aws` commands, filter output with --query/JMESPath, pick --profile/--region, paginate large result sets, dry-run destructive operations, debug credential, region or permission errors (AccessDenied, ExpiredToken, exit codes 252-255), or tear down AWS resources. Triggers on: aws, aws cli, awscli, aws s3, s3 sync, s3 cp, aws ec2, aws iam, aws sts, get-caller-identity, aws sso login, aws configure, cloudformation deploy, aws lambda invoke, aws logs tail, ecr login, eks update-kubeconfig.",
+      "version": "1.0.0",
+      "tool": "aws",
+      "tags": [
+        "aws",
+        "cloud",
+        "devops"
+      ],
+      "path": "skills/aws",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ac9c7da3189a83533a52d87187fe1264148568c52d9f3edf7989b37ba96f4591",
+          "size": 14529
+        },
+        {
+          "path": "references/configuration.md",
+          "sha256": "69c1cbe271950634ac4e1b818f59cf3754b96fba1ad63101fa7718baf285c423",
+          "size": 4948
+        },
+        {
+          "path": "references/global-options.md",
+          "sha256": "9b237140cc279d72e05dd749460b6af25c4f8a72e0a4b025bb2816de224a0aba",
+          "size": 2846
+        },
+        {
+          "path": "references/query-and-output.md",
+          "sha256": "5f0942f4dc5f3b27023ee318d3312001cee2762f96ba4794fe5d778b2a3a179e",
+          "size": 3656
+        },
+        {
+          "path": "references/services.md",
+          "sha256": "84ce4cbd56e7274990de17a93512c881a3b8467bebc2fc88a84f02f736e78e50",
+          "size": 9320
+        },
+        {
+          "path": "references/troubleshooting.md",
+          "sha256": "8c3858fcc1e30215eae65b9aa1afa8481fff7675b2c26f90c54b205e598f3860",
+          "size": 4416
+        }
+      ]
+    },
+    {
+      "name": "curl",
+      "description": "curl (v8.5) transfers data to or from a server using URLs over HTTP(S), FTP(S), SFTP, SCP, SMTP, IMAP, MQTT, WebSocket and more. Use it to call REST APIs, download or upload files, send form, JSON or multipart data, debug HTTP requests and headers, handle cookies, authenticate (Basic, Digest, client certs, AWS SigV4), resume downloads, and script HTTP checks with reliable exit codes. Triggers on: curl, make an HTTP request, call an API endpoint, POST JSON, download a file from a URL, upload a file, fetch a URL, check response headers, test an endpoint, debug TLS or a certificate error, send cookies, multipart form upload, HTTP status in a script, curlrc.",
+      "version": "1.0.0",
+      "tool": "curl",
+      "tags": [
+        "networking",
+        "http",
+        "cli"
+      ],
+      "path": "skills/curl",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ff2d0c4711b51a5769f959328be4a7fa86ab8dea93f23867db370997c9c67a4c",
+          "size": 12266
+        },
+        {
+          "path": "references/config-and-variables.md",
+          "sha256": "d4974d55da79c6d996701310ef13fd1f37955b454ccdbd1743042159ae84c93a",
+          "size": 3528
+        },
+        {
+          "path": "references/examples.md",
+          "sha256": "a2280e78deb15298eb322d39fe645ac89143c9cae40697d25884642e0af282aa",
+          "size": 5224
+        },
+        {
+          "path": "references/options.md",
+          "sha256": "e18ce2811f4a1e43db7b735ba1d2ee8210766de46abb6eec622321226528d295",
+          "size": 8728
+        },
+        {
+          "path": "references/troubleshooting.md",
+          "sha256": "a84959e1694ee8579b99a68b714f212421ddd28109b328cc45911bf41c0b4783",
+          "size": 4061
+        }
+      ]
+    },
+    {
+      "name": "docker",
+      "description": "Docker CLI (client for the Docker daemon) for building images, running and managing containers, and moving images to and from registries. Use when the user wants to run a container, open a shell in a running container, build an image from a Dockerfile, use buildx/bake, pull/push/tag images, log in to a registry, list or inspect containers and images, view logs, copy files in or out of a container, limit CPU/memory, publish ports, mount volumes, or point the CLI at a remote daemon via contexts/DOCKER_HOST. Triggers on: docker, docker run, docker exec, docker ps, docker build, docker buildx, docker bake, Dockerfile, container, image, registry, docker login, docker push, docker pull, docker logs, docker compose, port mapping, bind mount, multi-platform build, \"shell into container\", \"containerize this app\".",
+      "version": "1.0.0",
+      "tool": "docker",
+      "tags": [
+        "containers",
+        "devops",
+        "build"
+      ],
+      "path": "skills/docker",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "1e9fae04950d6e40a61492652c1a617076a6c4f2e1999ce6e3a473bc6178a550",
+          "size": 12799
+        },
+        {
+          "path": "references/build-and-bake.md",
+          "sha256": "4b0d65fa465f80ae131f60aaeddf075208fb2e023e5f8647453ca6370d20dcac",
+          "size": 6028
+        },
+        {
+          "path": "references/commands.md",
+          "sha256": "db0aa1033d23502c752f9b62b2bfb03b48d6c45cf30da110c908394a03adc94c",
+          "size": 7203
+        },
+        {
+          "path": "references/run-options.md",
+          "sha256": "25ad1656dc5373ec0fe36096d70fca4a746be077b3c40ef0dbe598cff14ef16d",
+          "size": 7450
+        },
+        {
+          "path": "references/troubleshooting.md",
+          "sha256": "59737cbabcddac0804483cfb89118eaeea9ca59bf03f22c9f810263947b96747",
+          "size": 3986
+        }
+      ]
+    },
+    {
+      "name": "ffmpeg",
+      "description": "FFmpeg universal media converter: transcode, cut, trim, convert, resize, compress and remux video and audio files. It can extract audio, strip streams, change frame rate, sample rate or channels, set metadata, apply video and audio filters, grab frames or thumbnails, make GIFs and stream-copy without re-encoding. Use when the user wants to convert mp4, mkv, mov, webm, mp3, wav, aac, flac or gif, change a codec (h264, h265, vp9, aac, opus), reduce file size or bitrate, cut a clip by timestamp, mute a video, rip audio, scale to 720p or 1080p, or list available codecs, formats and filters. Triggers on: ffmpeg, transcode, convert video, convert audio, extract audio, trim video, cut clip, remux, change container, compress video, resize video, video to gif, -c copy, -vf, -af.",
+      "version": "1.0.0",
+      "tool": "ffmpeg",
+      "tags": [
+        "media",
+        "video",
+        "audio",
+        "transcoding"
+      ],
+      "path": "skills/ffmpeg",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "8cc62359652a311d4a624a9661824259a0863a63f477ef7eaefe3edb79aa7f38",
+          "size": 11326
+        },
+        {
+          "path": "references/examples.md",
+          "sha256": "71187ea2a7ebfdcd7233bc68dcea35c743b83814fb0c395221fda1c618905228",
+          "size": 3504
+        },
+        {
+          "path": "references/options.md",
+          "sha256": "eb182f40be2c929bf5e469f2111d66695dff4e8e6737409a7c4980219540d9be",
+          "size": 4907
+        },
+        {
+          "path": "references/troubleshooting.md",
+          "sha256": "158bc69bf2f0e06a88d940feb1bd1863891dbcbc4e1ebb8fa3ba72cfd4851780",
+          "size": 3161
+        }
+      ]
+    },
+    {
+      "name": "gh",
+      "description": "GitHub CLI (gh) for working with GitHub from the terminal: pull requests, issues, repositories, releases, GitHub Actions runs and workflows, gists, secrets and variables, labels, searches, Projects, codespaces, and raw REST/GraphQL calls via `gh api`. Use it to open, review, check or merge a PR, check CI status, view failed job logs, rerun a workflow, create an issue, clone or fork a repo, cut a release, upload assets, set an Actions secret, or script GitHub with JSON output (--json/--jq). Triggers on: gh, github cli, pull request, PR, open a PR, merge PR, review PR, gh pr, gh issue, gh repo, gh release, gh run, gh workflow, gh api, github actions, CI checks, workflow run, github issue, github release, gist.",
+      "version": "1.0.0",
+      "tool": "gh",
+      "tags": [
+        "git",
+        "github",
+        "ci",
+        "devops"
+      ],
+      "path": "skills/gh",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "463b625f28e0830185df4c4ea64742b7a71517433ec6634426e135802be003f5",
+          "size": 13150
+        },
+        {
+          "path": "references/api-and-formatting.md",
+          "sha256": "efa5adece455ba5850e2832a5249990408318077291f82bd84a0fd470cf5fcfc",
+          "size": 4719
+        },
+        {
+          "path": "references/commands.md",
+          "sha256": "0eac6d590729b111747282a0f41de10f8872c4bdd8f8a94b047feaef115922f7",
+          "size": 6978
+        },
+        {
+          "path": "references/examples.md",
+          "sha256": "8c4f80c2114451c12692133b860148fc513f6888dd0f32acd6cfb96d2b5de2c6",
+          "size": 3789
+        },
+        {
+          "path": "references/troubleshooting.md",
+          "sha256": "684ab87353c00899901d0135df37e90910d5471db28eb9eb4d4abd9d44216f8c",
+          "size": 3453
+        }
+      ]
+    },
+    {
+      "name": "git",
+      "description": "Git distributed version control CLI (git 2.43). Use for any repository task: init/clone, status, staging (add/restore/rm/mv), commits and amends, diffs, log/show/blame/grep history search, branches (switch/branch), merge, rebase, cherry-pick, revert, reset, stash, tags, remotes (fetch/pull/push), worktrees, submodules, bisect, reflog recovery, config, and scripting with plumbing commands (rev-parse, for-each-ref, ls-files). Also covers running git non-interactively from an agent: no pager, no editor, no credential prompts. Triggers on: git, commit, branch, merge conflict, rebase, push, pull, PR branch, undo commit, revert, reset --hard, stash, cherry-pick, tag release, .gitignore, detached HEAD, force push, lost commit, git log, git diff, git blame, bisect, worktree, submodule.",
+      "version": "1.0.0",
+      "tool": "git",
+      "tags": [
+        "vcs",
+        "version-control",
+        "developer-tools"
+      ],
+      "path": "skills/git",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "feb661c472043fbc8186b42bea0b929584419d0a1353316ff659af362b2c37a1",
+          "size": 19708
+        },
+        {
+          "path": "references/commands.md",
+          "sha256": "9fab9a1e0dc6f5cc7cfdf5767f90a50023e8117ef387a926038ad0aa6421f01e",
+          "size": 10953
+        },
+        {
+          "path": "references/environment.md",
+          "sha256": "3e0ce09bf308eef7a44548e58a136097ea92014cb869990a101a5ab3c9dd268d",
+          "size": 9206
+        },
+        {
+          "path": "references/recovery.md",
+          "sha256": "c3ebb095a1aae2a6c0dcbf8e5bbc4212dd283a28d804d3678b891805211e4ad7",
+          "size": 6886
+        },
+        {
+          "path": "references/scripting.md",
+          "sha256": "d349ea39ee142d475b86be5f08bf6e04f147cb090761eb980c30bcb1d5eaa132",
+          "size": 5336
+        },
+        {
+          "path": "references/workflows.md",
+          "sha256": "e6042191ee2e895a5df72d0c093b6ae81aa5d89b58dba5402e5a9dc603ae561d",
+          "size": 4992
+        }
+      ]
+    },
+    {
+      "name": "jq",
+      "description": "Command-line JSON processor (jq 1.7). Use to pretty-print and validate JSON, extract fields, filter arrays by condition, reshape and build objects, map/sort/group/dedupe arrays, count and sum values, delete or rename keys, merge JSON files, turn JSON into plain text for shell scripts, read raw text lines into JSON, safely inject shell variables with --arg/--argjson, and make scripts branch on JSON content using -e exit codes. Triggers on: jq, parse JSON, query JSON, filter JSON, pretty print JSON, format/validate JSON, extract a field from JSON, JSON in bash or a shell script, NDJSON/JSON lines, jq select, jq map, jq -r, jq --arg, transform the JSON output of curl, kubectl, gh, aws, docker or terraform.",
+      "version": "1.0.0",
+      "tool": "jq",
+      "tags": [
+        "json",
+        "text-processing",
+        "shell",
+        "cli"
+      ],
+      "path": "skills/jq",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "3e5b5551e46559fda0ceb18a1d462dbaf92ea05cce7a4a53a17168b236d6457d",
+          "size": 15835
+        },
+        {
+          "path": "references/examples.md",
+          "sha256": "3f4250721aed0e9149f100f5510463fe0c56029a33a8befe3dc468b269338af6",
+          "size": 5115
+        },
+        {
+          "path": "references/filters.md",
+          "sha256": "fd141466d996d4ef2af6b5cdc577995b657444f2174f183028b8b136b95ac2e0",
+          "size": 8432
+        },
+        {
+          "path": "references/options.md",
+          "sha256": "6ecc3673741bfd0e3d3471b3944a4967eae1f3c2c07f54983a91086215d08a9f",
+          "size": 5391
+        },
+        {
+          "path": "references/troubleshooting.md",
+          "sha256": "c1a19f3fc256bf6a7c6057cdd865c0fef2d2c037989d8399513a2f09f1b0dcff",
+          "size": 4063
+        }
+      ]
+    },
+    {
+      "name": "kubectl",
+      "description": "kubectl is the Kubernetes command-line client. Use it to inspect, create, change, scale, roll out, debug and delete cluster resources (pods, deployments, services, jobs, config maps, secrets, nodes, RBAC). Use this skill when a user asks to list or describe pods, check why a pod is failing, read container logs, exec into a container, expose a deployment as a service, scale or autoscale a workload, restart or roll back a deployment, check rollout status, drain or cordon a node, generate YAML manifests with dry-run, query resource fields with jsonpath or custom-columns, look up field docs with kubectl explain, or safely delete resources. Triggers on: kubectl, k8s, kubernetes, kube, pod, deployment, namespace, rollout, rollback, scale replicas, HPA, autoscale, port-forward, CrashLoopBackOff, drain node, kustomize, \"kubectl get\", \"kubectl apply\", \"kubectl delete\", manifest, cluster.",
+      "version": "1.0.0",
+      "tool": "kubectl",
+      "tags": [
+        "kubernetes",
+        "containers",
+        "devops",
+        "cli"
+      ],
+      "path": "skills/kubectl",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e5047aeb934f15ca43bbe063295e5c8be28fccfda4145aa8d3192c651a7ed012",
+          "size": 15769
+        },
+        {
+          "path": "references/commands.md",
+          "sha256": "018268414b074ca6b02c7ed5fefaaa0fec2150c2530664165ca23d8987fbc4c5",
+          "size": 12818
+        },
+        {
+          "path": "references/output-and-selectors.md",
+          "sha256": "ee37861e890eb5f164e617630f3191ee6b0a2db2ac8044d8a9b47b89dee0481b",
+          "size": 3617
+        },
+        {
+          "path": "references/troubleshooting.md",
+          "sha256": "bf4269f08e52fad3bf6e430e8c00910f9c9cf8369548389c9aa41da976a97433",
+          "size": 4852
+        }
+      ]
+    },
+    {
+      "name": "rsync",
+      "description": "rsync is a fast file-copying tool for local copies, remote copies over SSH, and rsync daemons. Its delta-transfer algorithm sends only the parts of files that changed. Use it to copy, sync, mirror or back up directories, push and pull files to and from servers over ssh, and make incremental hard-link snapshots with --link-dest. It can also resume interrupted large transfers, preview changes with a dry run, delete extraneous destination files safely, and filter files with include and exclude rules. Triggers on: rsync, sync folders, mirror directory, copy to server, backup over ssh, incremental backup, resume transfer, rsync --delete, trailing slash, rsync exclude, rsync daemon, rsync://, host::module, scp alternative.",
+      "version": "1.0.0",
+      "tool": "rsync",
+      "tags": [
+        "file-transfer",
+        "backup",
+        "sync",
+        "ssh"
+      ],
+      "path": "skills/rsync",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "0e172bf74496118d646048e4dcd0319dc6047392018ba0be94bc11c11ec6ce83",
+          "size": 11996
+        },
+        {
+          "path": "references/daemon.md",
+          "sha256": "b29afbc14ab280085010cd86b6662b0b412485ca0441381353f0db0330945500",
+          "size": 3848
+        },
+        {
+          "path": "references/examples.md",
+          "sha256": "aae8e1fa8897284000ea7eb61fbe0690b3720e6f9bbfd235100e6e17163aadb2",
+          "size": 5266
+        },
+        {
+          "path": "references/options.md",
+          "sha256": "a2600f1d9a9fc8140314a61b36644cccff07b86a1c937a1a7af516a38b963bc5",
+          "size": 12327
+        },
+        {
+          "path": "references/troubleshooting.md",
+          "sha256": "98844c6c5fb389d318fa12df978b9370c91efaaaa239608669198d0376300a3d",
+          "size": 5211
+        }
+      ]
+    },
+    {
+      "name": "stripe",
+      "description": "Stripe CLI (`stripe`) for building, testing and managing a Stripe integration from the terminal. Use it to log in to Stripe or create a keyless sandbox, forward webhooks to localhost (`stripe listen --forward-to`), fire test events (`stripe trigger payment_intent.succeeded`), resend events, watch API request logs live (`stripe logs tail`), and create, retrieve, update, list or delete API objects (`stripe customers create`, `stripe get /v1/charges`, `stripe post`, `stripe delete`). It also covers fixtures for seeding test data, config/API keys, switching accounts, opening Dashboard pages, and setting up AI agent tooling. Use this skill when the user mentions: stripe cli, stripe listen, stripe trigger, webhook signing secret whsec_, test webhooks locally, stripe login, stripe sandbox, stripe fixtures, stripe logs tail, stripe events resend, STRIPE_API_KEY, Stripe test mode / sandbox data, or stripe agent setup.",
+      "version": "1.0.0",
+      "tool": "stripe",
+      "tags": [
+        "payments",
+        "stripe",
+        "webhooks",
+        "saas-cli"
+      ],
+      "path": "skills/stripe",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "3c4f530efacd3147aa49b02ad1d2d0ffed241e26ece415e3e1634f2f079ca432",
+          "size": 13974
+        },
+        {
+          "path": "references/authentication.md",
+          "sha256": "3e4f294b01739475080ca7b90fd428f4af3b4c9cf814711e4f834f301cab206f",
+          "size": 4640
+        },
+        {
+          "path": "references/commands.md",
+          "sha256": "19ed1cee5850db1859009b55e2c5dfb2b407d125348a2dbff87e13c5a6c83229",
+          "size": 15934
+        },
+        {
+          "path": "references/troubleshooting.md",
+          "sha256": "2469e6e3aafe2856d0d3f91133e06163a3527e7b00d669d4f55492cb62bb9b6d",
+          "size": 4206
+        },
+        {
+          "path": "references/webhooks-and-testing.md",
+          "sha256": "17a19cd89ce38d1ad4010d70de6b3fc338454457267d40fc9d3e79d5cbecfe03",
+          "size": 9014
+        }
+      ]
+    },
+    {
+      "name": "tar",
+      "description": "GNU tar archiving utility for bundling files and directories into a single archive (.tar, .tar.gz/.tgz, .tar.bz2, .tar.xz, .tar.zst) and listing, extracting, comparing, appending to or deleting from archives. Use when asked to create a tarball, compress a directory, unpack or extract a .tar.gz/.tgz/.tar.xz/.tar.bz2/.tar.zst file, list or inspect what is inside an archive, extract a single file, strip the top-level folder, exclude files (node_modules, .git) from a backup, make incremental or reproducible archives, stream a directory over ssh, or interpret tar exit codes and errors. Triggers on: tar, tarball, tar.gz, tgz, untar, unpack archive, extract archive, compress folder, tar -xzf, tar -czf, tar -tvf, --strip-components, --exclude, incremental backup, listed-incremental.",
+      "version": "1.0.0",
+      "tool": "tar",
+      "tags": [
+        "archiving",
+        "compression",
+        "backup",
+        "filesystem"
+      ],
+      "path": "skills/tar",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "7cd6a53d555b991a280538b69c8dfcf707dd970cf46218b1cef0876fa6db97aa",
+          "size": 14405
+        },
+        {
+          "path": "references/examples.md",
+          "sha256": "da0f39f9b46047b39bf70939ab2298603d2b956fb93556a372f5fc2355d975b6",
+          "size": 5637
+        },
+        {
+          "path": "references/options.md",
+          "sha256": "e70cf2cbabd3d1a469f7b2e44d9d117acc691b359d0417a4c9ed6bc1a8fcaa28",
+          "size": 12612
+        },
+        {
+          "path": "references/troubleshooting.md",
+          "sha256": "0e7d59fda77da076e387a3925ca4a15ff123ed2fb8c9703a1408069847136c7a",
+          "size": 4975
+        }
+      ]
+    },
+    {
+      "name": "terraform",
+      "description": "HashiCorp Terraform CLI for infrastructure as code (IaC). It provisions, changes and destroys cloud and on-prem resources (AWS, Azure, GCP, Kubernetes and more) from declarative HCL (.tf) files. Use this skill to write or review Terraform configuration and to run init/plan/apply/destroy safely. It also covers remote state backends (S3, HCP Terraform), state locking, workspaces and importing existing resources (import blocks, terraform query). Other topics: refactoring with moved/removed blocks and terraform state mv/rm, saved plans in CI, provider lock files, terraform fmt/validate/test, and debugging with TF_LOG. Triggers on: terraform, tf, tfstate, tfvars, HCL, IaC, terraform plan, terraform apply, terraform init, terraform destroy, state lock, backend config, provider version, .terraform.lock.hcl, import existing resource, drift detection, HCP Terraform, Terraform Cloud.",
+      "version": "1.0.0",
+      "tool": "terraform",
+      "tags": [
+        "infrastructure-as-code",
+        "devops",
+        "cloud"
+      ],
+      "path": "skills/terraform",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "624465dc64431d26b337ffe170996c5b2ac670b88776fdc868e4dd521c2ba994",
+          "size": 17272
+        },
+        {
+          "path": "references/automation.md",
+          "sha256": "ce5132322708b3800257eb42cad09527ed499b16736c0d0984b404375f243ae1",
+          "size": 3846
+        },
+        {
+          "path": "references/commands.md",
+          "sha256": "ec3d53082009e8a312cce49481d3b25b763b19dfca2f817be3ca957e29a51b75",
+          "size": 9451
+        },
+        {
+          "path": "references/configuration.md",
+          "sha256": "ff8436c3f52151b6ff4f655ea9097ccbc80b6f3cd0f7a03dff9a5666d237589f",
+          "size": 3677
+        },
+        {
+          "path": "references/state-and-refactoring.md",
+          "sha256": "1c54fd2d05fd863319995ca8526ad172901bd137f5e0916fa79f763d1b8a40d2",
+          "size": 5488
+        },
+        {
+          "path": "references/troubleshooting.md",
+          "sha256": "b606f1d7e8d2fc6edf7af8ac38b17d37d915d2bb01417ed1afbc59d1352ebbb6",
+          "size": 4728
+        }
+      ]
+    }
+  ]
+}

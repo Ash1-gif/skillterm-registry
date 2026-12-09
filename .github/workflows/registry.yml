@@ -1,0 +1,51 @@
+name: registry
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths: ["skills/**", "scripts/**", ".github/workflows/registry.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml==6.0.2
+      - run: python3 scripts/registry.py validate
+
+  # Rebuild index.json on main, pinned to the commit that holds the skill files,
+  # so every install is reproducible and hash-verified.
+  index:
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency: index
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml==6.0.2
+      - name: Build index.json
+        run: python3 scripts/registry.py build --commit "$GITHUB_SHA" --repo "$GITHUB_REPOSITORY"
+      - name: Commit index.json
+        run: |
+          if git diff --quiet -- index.json; then
+            echo "index.json unchanged"
+            exit 0
+          fi
+          git config user.name "skillterm-registry-bot"
+          git config user.email "registry-bot@users.noreply.github.com"
+          git add index.json
+          git commit -m "chore: rebuild index.json for ${GITHUB_SHA::7} [skip ci]"
+          git push
