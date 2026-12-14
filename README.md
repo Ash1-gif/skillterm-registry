@@ -9,7 +9,7 @@ skillterm search kubernetes      # find a skill
 skillterm install kubectl        # install it where your agent reads skills
 ```
 
-Don't have skillterm? `cargo install skillterm`, `brew install agentskillspro/tap/skillterm` or `npx @agentskillspro/skillterm`. See [skillterm.agentskillspro.com](https://skillterm.agentskillspro.com).
+Don't have skillterm? `brew install agentskillspro/tap/skillterm`, or build it with `cargo install --locked --git https://github.com/agentskillspro/skillterm skillterm` (it isn't on crates.io or npm yet). See [skillterm.agentskillspro.com](https://skillterm.agentskillspro.com).
 
 Every file is listed in [`index.json`](index.json) with its SHA-256, pinned to a commit, and `skillterm install` checks each hash before anything reaches your skills folder.
 
