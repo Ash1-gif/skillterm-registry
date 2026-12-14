@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask a question
+    url: https://github.com/agentskillspro/skillterm-registry/discussions/categories/q-a
+    about: Questions about writing, checking or using a skill. Ask in Discussions Q&A.
+  - name: Report a security problem privately
+    url: https://github.com/agentskillspro/skillterm-registry/security/advisories/new
+    about: A skill that tells an agent to run something destructive or send data somewhere. Please don't open a public issue.
